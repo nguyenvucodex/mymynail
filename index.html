@@ -1,0 +1,362 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mymy Nail - tiệm nail chăm sóc móng, sơn gel, đắp gel, vẽ móng nghệ thuật và spa tay chân. Đặt lịch nhanh qua điện thoại hoặc Zalo." />
+  <title>Mymy Nail</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Mymy Nail">Mymy Nail</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Điều hướng chính">
+      <a href="#home">Trang Chủ</a>
+      <a href="#services">Dịch Vụ</a>
+      <a href="#pricing">Bảng Giá</a>
+      <a href="#gallery">Thư Viện</a>
+      <a href="#reviews">Đánh Giá</a>
+      <a href="#staff">Nghệ Nhân</a>
+      <a href="#faq">Câu Hỏi</a>
+      <a href="#booking">Liên Hệ</a>
+    </nav>
+    <a class="nav-cta" href="#booking">Đặt Lịch</a>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Nâng Tầm Vẻ Đẹp Đôi Bàn Tay</h1>
+        <p class="hero-text">
+          Trải nghiệm dịch vụ làm móng cao cấp trong không gian sang trọng và thư giãn.
+          Nghệ thuật tinh tế dành riêng cho bạn.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#booking">Đặt Lịch Ngay</a>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section services-section" id="services">
+      <div class="section-heading services-heading">
+        <h2>Dịch Vụ Cao Cấp</h2>
+        <div class="title-rule" aria-hidden="true"></div>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="service-image img-manicure"></div>
+          <div>
+            <h3>Chăm Sóc Tay Cao Cấp</h3>
+            <p>Chăm sóc móng và sơn gel chuyên nghiệp, mang lại vẻ đẹp hoàn hảo và độ bền dài lâu.</p>
+          </div>
+        </article>
+        <article class="service-card">
+          <div class="service-image img-pedicure"></div>
+          <div>
+            <h3>Chăm Sóc Chân Êm Ái</h3>
+            <p>Massage chân chuyên sâu và chăm sóc móng chân toàn diện trong không gian thư thái.</p>
+          </div>
+        </article>
+        <article class="service-card">
+          <div class="service-image img-nail-art"></div>
+          <div>
+            <h3>Vẽ Móng Nghệ Thuật</h3>
+            <p>Thiết kế mẫu móng độc bản theo yêu cầu, thể hiện cá tính và phong cách riêng biệt.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section price-section" id="pricing">
+      <div class="section-heading price-heading">
+        <h2>Bảng Giá Dịch Vụ</h2>
+        <div class="title-rule" aria-hidden="true"></div>
+        <p>Bảng giá chi tiết cho các dịch vụ chăm sóc và làm đẹp tại Mymy Nail.</p>
+      </div>
+      <div class="price-grid">
+        <article class="price-card cute-price-card">
+          <span class="price-kicker">Cơ bản</span>
+          <h3>Chăm sóc tay &amp; chân</h3>
+          <ul>
+            <li><span>Cắt da &amp; Sơn thường</span><strong>150k</strong></li>
+            <li><span>Sơn Gel</span><strong>250k</strong></li>
+            <li><span>Spa chăm sóc tay/chân</span><strong>350k</strong></li>
+          </ul>
+        </article>
+        <article class="price-card cute-price-card featured-price">
+          <span class="price-kicker">Được yêu thích</span>
+          <h3>Vẽ móng nghệ thuật</h3>
+          <ul>
+            <li><span>Vẽ móng đơn giản</span><strong>50k/ngón</strong></li>
+            <li><span>Đính đá/phụ kiện</span><strong>20k+</strong></li>
+            <li><span>Ẩn hoa/xà cừ</span><strong>80k+</strong></li>
+          </ul>
+        </article>
+        <article class="price-card cute-price-card">
+          <span class="price-kicker">Chăm sóc thêm</span>
+          <h3>Dịch vụ khác</h3>
+          <ul>
+            <li><span>Phá gel</span><strong>50k</strong></li>
+            <li><span>Nối móng</span><strong>450k</strong></li>
+            <li><span>Chăm sóc móng hư tổn</span><strong>200k</strong></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="section-heading gallery-heading">
+        <h2>Thư Viện Nghệ Thuật</h2>
+        <div class="title-rule" aria-hidden="true"></div>
+        <p>Những tác phẩm tinh tế từ các nghệ nhân của Mymy Nail.</p>
+      </div>
+      <div class="gallery-grid art-gallery-grid">
+        <div class="gallery-item gallery-large art-style-one" aria-label="Bộ móng tông hồng sữa thanh lịch"></div>
+        <div class="gallery-item art-style-two" aria-label="Bộ móng nude tự nhiên"></div>
+        <div class="gallery-item art-style-three" aria-label="Bộ móng đen bóng sang trọng"></div>
+        <div class="gallery-item gallery-wide art-style-four" aria-label="Bộ móng nhẹ nhàng cầm hoa trắng"></div>
+      </div>
+    </section>
+
+    <section class="section reviews-section" id="reviews">
+      <div class="section-heading reviews-heading">
+        <h2>Khách Hàng Nói Gì Về Mymy Nail</h2>
+        <div class="title-rule" aria-hidden="true"></div>
+        <p>Những phản hồi nhỏ nhưng thật từ các khách đã ghé Mymy Nail.</p>
+      </div>
+      <div class="review-summary">
+        <div>
+          <strong>4.9</strong>
+          <span>★★★★★</span>
+        </div>
+        <p>Dựa trên hơn 120 lượt hẹn và phản hồi tại tiệm.</p>
+      </div>
+      <div class="review-grid">
+        <article class="review-card authentic-review">
+          <div class="review-topline">
+            <div class="stars">★★★★★</div>
+            <span>Google</span>
+          </div>
+          <p>"Mình làm sơn gel màu hồng sữa, tiệm tư vấn form móng rất kỹ nên lên tay nhìn tự nhiên. Làm sạch da nhẹ, không đau, sơn bóng và giữ được lâu."</p>
+          <div class="review-tags"><span>Sơn gel</span><span>Form móng tự nhiên</span></div>
+          <div class="review-author">
+            <span class="avatar">MH</span>
+            <div>
+              <strong>Minh Hạnh</strong>
+              <small>Khách ghé tháng 7</small>
+            </div>
+          </div>
+        </article>
+        <article class="review-card authentic-review featured-review">
+          <div class="review-topline">
+            <div class="stars">★★★★★</div>
+            <span>Zalo</span>
+          </div>
+          <p>"Mình gửi mẫu trước qua Zalo, tới nơi được chỉnh lại màu cho hợp da hơn. Bộ móng đi tiệc nhìn xinh mà không bị quá lố, bạn bè hỏi địa chỉ nhiều."</p>
+          <div class="review-tags"><span>Vẽ móng</span><span>Tư vấn theo mẫu</span></div>
+          <div class="review-author">
+            <span class="avatar">TL</span>
+            <div>
+              <strong>Thanh Lam</strong>
+              <small>Đặt lịch qua Zalo</small>
+            </div>
+          </div>
+        </article>
+        <article class="review-card authentic-review">
+          <div class="review-topline">
+            <div class="stars">★★★★★</div>
+            <span>Tại tiệm</span>
+          </div>
+          <p>"Mình thích nhất phần spa chân, mùi dưỡng dễ chịu và massage vừa lực. Không gian sạch, yên tĩnh, làm xong thấy nhẹ chân hẳn."</p>
+          <div class="review-tags"><span>Spa chân</span><span>Thư giãn</span></div>
+          <div class="review-author">
+            <span class="avatar">AN</span>
+            <div>
+              <strong>Ánh Ngọc</strong>
+              <small>Khách quay lại lần 2</small>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+
+    <section class="section staff-section" id="staff">
+      <div class="section-heading staff-heading">
+        <h2>Nghệ Nhân Của Chúng Tôi</h2>
+        <div class="title-rule" aria-hidden="true"></div>
+      </div>
+      <div class="staff-grid">
+        <article class="staff-card">
+          <div class="staff-photo staff-elena"></div>
+          <h3>Elena Tran</h3>
+          <span>Kỹ thuật viên chính</span>
+        </article>
+        <article class="staff-card">
+          <div class="staff-photo staff-mai"></div>
+          <h3>Mai Le</h3>
+          <span>Chuyên viên vẽ móng</span>
+        </article>
+        <article class="staff-card">
+          <div class="staff-photo staff-sophie"></div>
+          <h3>Sophie Nguyen</h3>
+          <span>Chuyên viên chăm sóc</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="faq">
+      <div class="section-heading faq-heading">
+        <h2>Câu Hỏi Thường Gặp Về Mymy Nail</h2>
+        <div class="title-rule" aria-hidden="true"></div>
+        <p>Những điều khách thường hỏi trước khi đặt lịch làm móng tại tiệm.</p>
+      </div>
+      <div class="faq-list">
+        <article class="faq-item is-open">
+          <button class="faq-question" type="button" aria-expanded="true">
+            <span>Làm nail ở Mymy Nail có cần đặt lịch trước không?</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.7 9.3a1 1 0 0 1 1.4 0l3.9 3.9 3.9-3.9a1 1 0 1 1 1.4 1.4l-4.6 4.6a1 1 0 0 1-1.4 0l-4.6-4.6a1 1 0 0 1 0-1.4Z"/></svg>
+          </button>
+          <div class="faq-answer"><p>Bạn nên đặt lịch trước qua Zalo hoặc form trên website để Mymy Nail chuẩn bị thợ và khung giờ phù hợp. Tiệm vẫn nhận khách ghé trực tiếp nếu còn lịch trống.</p></div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span>Sơn gel thường giữ được bao lâu?</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.7 9.3a1 1 0 0 1 1.4 0l3.9 3.9 3.9-3.9a1 1 0 1 1 1.4 1.4l-4.6 4.6a1 1 0 0 1-1.4 0l-4.6-4.6a1 1 0 0 1 0-1.4Z"/></svg>
+          </button>
+          <div class="faq-answer"><p>Thông thường sơn gel giữ đẹp khoảng 2-3 tuần tùy nền móng và cách sinh hoạt. Sau khi làm, bạn nên hạn chế ngâm nước nóng lâu trong 24 giờ đầu.</p></div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span>Có thể gửi mẫu nail trước để được tư vấn không?</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.7 9.3a1 1 0 0 1 1.4 0l3.9 3.9 3.9-3.9a1 1 0 1 1 1.4 1.4l-4.6 4.6a1 1 0 0 1-1.4 0l-4.6-4.6a1 1 0 0 1 0-1.4Z"/></svg>
+          </button>
+          <div class="faq-answer"><p>Có. Bạn có thể gửi hình mẫu qua Zalo, tiệm sẽ tư vấn màu, kiểu dáng, thời gian làm và mức giá dự kiến trước khi bạn đến.</p></div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span>Móng yếu hoặc dễ gãy có làm được không?</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.7 9.3a1 1 0 0 1 1.4 0l3.9 3.9 3.9-3.9a1 1 0 1 1 1.4 1.4l-4.6 4.6a1 1 0 0 1-1.4 0l-4.6-4.6a1 1 0 0 1 0-1.4Z"/></svg>
+          </button>
+          <div class="faq-answer"><p>Được, nhưng thợ sẽ kiểm tra nền móng trước và gợi ý phương án nhẹ nhất như dưỡng móng, phục hồi hoặc chọn kiểu sơn phù hợp để hạn chế hư tổn.</p></div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">
+            <span>Tiệm có nhận làm nail đi tiệc, cô dâu hoặc dịp đặc biệt không?</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.7 9.3a1 1 0 0 1 1.4 0l3.9 3.9 3.9-3.9a1 1 0 1 1 1.4 1.4l-4.6 4.6a1 1 0 0 1-1.4 0l-4.6-4.6a1 1 0 0 1 0-1.4Z"/></svg>
+          </button>
+          <div class="faq-answer"><p>Có. Mymy Nail có thể tư vấn mẫu theo trang phục, tone makeup và dịp sử dụng. Với mẫu cầu kỳ, bạn nên gửi hình trước để tiệm sắp xếp thời gian phù hợp.</p></div>
+        </article>
+      </div>
+    </section>
+    <section class="booking-section" id="booking">
+      <div class="booking-panel booking-form-panel">
+        <h2>Đặt Lịch Ngay</h2>
+        <form class="booking-form">
+          <label>
+            <span>Họ và Tên</span>
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            <span>Số Điện Thoại</span>
+            <input type="tel" name="phone" required />
+          </label>
+          <label>
+            <span class="sr-only">Chọn Dịch Vụ</span>
+            <select name="service" required>
+              <option value="">Chọn Dịch Vụ</option>
+              <option>Chăm sóc tay cao cấp</option>
+              <option>Chăm sóc chân thư giãn</option>
+              <option>Vẽ móng nghệ thuật</option>
+              <option>Nối móng</option>
+            </select>
+          </label>
+          <label>
+            <span class="sr-only">Ngày hẹn</span>
+            <input type="date" name="date" />
+          </label>
+          <button class="btn primary" type="submit">Gửi Yêu Cầu</button>
+        </form>
+      </div>
+      <div class="booking-panel booking-contact-panel">
+        <h2>Thông Tin Liên Hệ</h2>
+        <div class="booking-contact-list">
+          <p><span></span> <a href="https://www.google.com/maps/place/Mymy+nail+room/@15.6956037,108.2713342,100m/data=!3m1!1e3!4m6!3m5!1s0x3169e3004ff9c283:0xe34b9a0b412f4701!8m2!3d15.6954671!4d108.2714744!16s%2Fg%2F11njxz15th?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noreferrer">Mymy nail room - xem trên Google Maps</a></p>
+          <p><span></span> 0909 123 456</p>
+          <p><span></span> Thứ Hai - Chủ Nhật: 9:00 - 20:00</p>
+        </div>
+        <iframe class="map-frame" src="https://www.google.com/maps?q=15.6954671,108.2714744&z=19&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Bản đồ Mymy Nail"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-brand-block">
+        <a class="footer-brand" href="#home">Mymy Nail</a>
+        <p>Không gian làm đẹp tinh tế, nhẹ nhàng và sạch sẽ, nơi từng bộ móng được chăm chút theo phong cách riêng của bạn.</p>
+        <a class="footer-cta" href="#booking">Đặt lịch ngay</a>
+      </div>
+      <div class="footer-column">
+        <h3>Khám phá</h3>
+        <a href="#services">Dịch vụ</a>
+        <a href="#pricing">Bảng giá</a>
+        <a href="#gallery">Thư viện mẫu</a>
+        <a href="#staff">Nghệ nhân</a>
+      </div>
+      <div class="footer-column">
+        <h3>Liên hệ</h3>
+        <a href="https://www.google.com/maps/place/Mymy+nail+room/@15.6956037,108.2713342,100m/data=!3m1!1e3!4m6!3m5!1s0x3169e3004ff9c283:0xe34b9a0b412f4701!8m2!3d15.6954671!4d108.2714744!16s%2Fg%2F11njxz15th?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noreferrer">Google Maps</a>
+        <a href="tel:0909123456">0909 123 456</a>
+        <a href="https://zalo.me/0909123456" target="_blank" rel="noreferrer">Nhắn Zalo</a>
+      </div>
+      <div class="footer-column">
+        <h3>Giờ mở cửa</h3>
+        <p>Thứ Hai - Chủ Nhật</p>
+        <p>9:00 - 20:00</p>
+        <span class="footer-badge">Nhận lịch hẹn mỗi ngày</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Mymy Nail. Tất cả quyền được bảo lưu.</span>
+      <span>Nail xinh, chăm tay kỹ, đặt lịch thật nhanh.</span>
+    </div>
+  </footer>
+
+  <div class="contact-widget" aria-label="Liên hệ nhanh">
+    <a class="contact-item phone" href="tel:0909123456" aria-label="Gọi điện">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.3-.3.74-.39 1.13-.26 1.24.41 2.57.63 3.95.63.61 0 1.11.5 1.11 1.11v3.49c0 .61-.5 1.11-1.11 1.11C10.65 21.76 2.24 13.35 2.24 3.51c0-.61.5-1.11 1.11-1.11h3.5c.61 0 1.11.5 1.11 1.11 0 1.38.22 2.71.63 3.95.12.39.04.82-.27 1.13l-2.2 2.2Z"/></svg>
+    </a>
+    <a class="contact-item messenger" href="https://m.me/" target="_blank" rel="noreferrer" aria-label="Nhắn Messenger">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.16 2 11.29c0 2.93 1.46 5.54 3.75 7.24V22l3.43-1.88c.9.25 1.85.38 2.82.38 5.52 0 10-4.16 10-9.29S17.52 2 12 2Zm1.07 12.53-2.55-2.72-4.98 2.72 5.46-5.8 2.61 2.72 4.92-2.72-5.46 5.8Z"/></svg>
+    </a>
+    <a class="contact-item zalo" href="https://zalo.me/0909123456" target="_blank" rel="noreferrer" aria-label="Nhắn Zalo">
+      <span>Zalo</span>
+    </a>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
